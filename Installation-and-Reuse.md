@@ -22,6 +22,6 @@ and is currently maintained by NPFI (https://npfi.org).
 License: GNU General Public License v3.0 (https://www.gnu.org/licenses/gpl.txt)
 
 For more details on using Homeroom as a project in a CO-FOSS course, visit the project Wiki
- (https://github.com/megandalster/rmhb-homeroom/wiki/Project-Resources/).
+ (https://github.com/megandalster/rmh-homeroomcivi/wiki/Project-Resources/).
 
 For any questions, please contact [Allen Tucker](mailto:allen@npfi.org).
