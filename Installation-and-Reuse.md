@@ -4,7 +4,7 @@ for the Ronald McDonald Houses in Portland and Bangor, Maine.
 Installation: Homeroom runs on an Apache/MySQL/PHP server.  To install it, 
 
 1. Download [Homeroom Demo](https://drive.google.com/drive/folders/1ycMzzKwT40F3vcCcU2hx2ingBjgAz5zQ?usp=sharing), which has 2 files: rmhb-homeroom.zip and homeroomdb.sql
-1. create a MySQL database "homeroomdb" on your server's localhost with database, user, and password 
+1. create a MySQL database "homeroomdb" on your server's localhost with user and password 
  = "homeroomdb"
 1. Import the file "homeroomdb.sql" from your downloaded Demo Version into the 
 database homeroomdb.
